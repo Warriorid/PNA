@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "src": "https://cdn.finam.ru/images/publications/1671634/T_Bank_logo_s_sajta_18d16127ce.jpg",
+    "title": "Т-Банк",
+    "text": "Он такой один."
+  },
+  {
+    "id": 2,
+    "src": "https://i.pinimg.com/originals/84/bb/9e/84bb9e34690e222a130f83a6ec1bc4e1.jpg",
+    "title": "КАМАЗ",
+    "text": "Ведущий мировой производитель грузовиков"
+  },
+  {
+    "id": 3,
+    "src": "https://avatars.mds.yandex.net/get-altay/11376278/2a0000019039736745447957ec56e8f2da97/orig",
+    "title": "Роснефть",
+    "text": "Крупнейшая российская нефтянная компания"
+  },
+  {
+    "id": 4,
+    "src": "https://abiturient.tpu.ru/uploads/fc3dcf6d6c36937cee5279e9857e5782.jpg",
+    "title": "Лукойл",
+    "text": "Входит в ТОП-3 по добычи нефти в России"
+  }
+]

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>T-Калькулятор</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="body-theme">
+    <nav class="navbar">
+        <div class="left-section">
+            <div class="logo-container">
+                <img src="image/logo.png" alt="Логотип" class="logo">
+                <span class="logo-text">Калькулятор</span>
+            </div>
+            
+            <div class="author-info">
+                <details>
+                    <summary>Автор</summary>
+                    <div class="author-details">
+                        <p>Илюхин Илья Денисович</p>
+                        <p>Группа: ИУ5-46Б</p>
+                    </div>
+                </details>
+            </div>
+            <div class="purpose-info">
+                <details>
+                    <summary>Цель</summary>
+                    <div class="purpose-details">
+                        <p>Знакомство с основами верстки</p>
+                        <p>на HTML и стилизации с помощью CSS</p>
+                    </div>
+                </details>
+            </div>
+            <a href="../lab3/index.html" class="investment-btn">T-Инвестиции</a>
+        </div>
+
+        
+        <button class="theme-toggle" id="theme-toggle" title="Сменить тему">
+            <span class="theme-icon">🌙</span>
+        </button>
+    </nav>
+    
+    <div class="calculator">
+        <div class="display" id="result">0</div>
+    
+        <div class="buttons">
+            <button class="clear" id="btn_op_clear">C</button>
+            <button class="operator" id="btn_op_sign">+/-</button>
+            <button class="operator" id="btn_op_sqrt">√</button>
+            <button class="operator" id="btn_op_backspace">←</button>
+            
+            <button class="operator" id="btn_op_square">x²</button>
+            <button class="operator" id="btn_op_reciprocal">x!</button>
+            <button class="operator" id="btn_op_percent">%</button>
+            <button class="operator" id="btn_op_div">/</button>
+            
+            <button id="btn_digit_7">7</button>
+            <button id="btn_digit_8">8</button>
+            <button id="btn_digit_9">9</button>
+            <button class="operator" id="btn_op_mult">×</button>
+            
+            <button id="btn_digit_4">4</button>
+            <button id="btn_digit_5">5</button>
+            <button id="btn_digit_6">6</button>
+            <button class="operator" id="btn_op_minus">-</button>
+            
+            <button id="btn_digit_1">1</button>
+            <button id="btn_digit_2">2</button>
+            <button id="btn_digit_3">3</button>
+            <button class="operator" id="btn_op_plus">+</button>
+            
+            <button class="operator" id="btn_op_zeros">000</button>
+            <button id="btn_digit_0">0</button>
+            <button class="operator" id="btn_digit_dot">.</button>
+            <button class="equals" id="btn_op_equal">=</button>
+        </div>
+    </div>
+    
+    <div class="footer">
+        <span class="footer-text">ЛР выполнена Илюхин И.Д.</span>
+        <a href="https://github.com/Warriorid" class="github-btn" target="_blank">
+            GitHub
+        </a>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+/* Навигационная панель */
+.navbar {
+    background-color: white;
+    color: #212121;
+    padding: 10px 20px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+  }
+  
+  .left-section {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+  }
+  
+  .logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .logo {
+    height: 40px;
+    width: auto;
+  }
+  
+  .logo-text {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #212121;
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+  }
